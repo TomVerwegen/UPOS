@@ -1,0 +1,55 @@
+# Controles voor de UPOS-repository zelf.
+# UPOS bevat geen app, alleen documenten. Daarom controleren we:
+#  1. Werken alle links tussen de documenten?
+#  2. Zijn de sjabloon-bestanden voor GitHub geldig (geen tikfouten in YAML)?
+#  3. Staan er geen geheimen in?
+
+name: Controles
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: controles-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  documenten:
+    name: Links en sjablonen
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Links controleren
+        run: python .github/scripts/check_links.py
+      - name: YAML-bestanden controleren
+        run: |
+          pip install --quiet pyyaml
+          python -c "
+          import glob, yaml, sys
+          files = glob.glob('**/*.yml', recursive=True) + glob.glob('.github/**/*.yml', recursive=True)
+          for f in sorted(set(files)):
+              yaml.safe_load(open(f, encoding='utf-8'))
+              print('OK', f)
+          "
+
+  geheimen:
+    name: Geheimen-scan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

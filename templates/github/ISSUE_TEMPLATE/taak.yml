@@ -1,0 +1,46 @@
+name: Taak
+description: Een nieuwe taak uit de planning (functie, verbetering of klus)
+title: "T0xx — "
+labels: ["taak"]
+body:
+  - type: textarea
+    id: doel
+    attributes:
+      label: Doel
+      description: Waarom is dit nodig?
+    validations:
+      required: true
+  - type: textarea
+    id: werk
+    attributes:
+      label: Wat er gedaan wordt
+      description: De concrete stappen.
+  - type: dropdown
+    id: prioriteit
+    attributes:
+      label: Prioriteit (MoSCoW)
+      options:
+        - Must — zonder dit werkt het niet
+        - Should — belangrijk, kan even wachten
+        - Could — als er tijd is
+    validations:
+      required: true
+  - type: input
+    id: afhankelijk
+    attributes:
+      label: Hangt af van
+      description: Taaknummers, of "–"
+  - type: textarea
+    id: klaar
+    attributes:
+      label: Klaar als (acceptatiecriteria)
+      description: Lijstje van dingen die waar moeten zijn.
+      value: |
+        - [ ]
+    validations:
+      required: true
+  - type: textarea
+    id: testen
+    attributes:
+      label: Testen
+      description: Welke tests, en wat moet Tom op de preview bekijken?

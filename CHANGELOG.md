@@ -2,6 +2,13 @@
 
 Indeling per versie: **Toegevoegd**, **Gewijzigd**, **Hersteld**, **Verwijderd**, **Beveiliging**.
 
+## [1.0-github] — 2026-12-11
+
+### Toegevoegd
+- `GITHUB_SETUP.md`: welke GitHub-bestanden per projectgrootte, wat werkt op welk account, stappenplannen voor het slot op `main` en Dependabot, versielabels.
+- `templates/github/`: pull request-sjabloon, issue-formulieren (taak, fout), automatische controles (`controles.yml`), extra beveiliging (`beveiliging.yml`, alleen openbaar), Dependabot.
+- `.github/` voor UPOS zelf: controles op links, YAML en geheimen, en een pull request-sjabloon.
+
 ## [1.0-sjablonen] — 2026-12-11
 
 ### Toegevoegd

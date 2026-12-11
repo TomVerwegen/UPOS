@@ -8,13 +8,14 @@
 
 | | |
 |---|---|
-| **Fase** | Implementatiefase C — projectsjablonen |
-| **Bezig met** | C — sjablonen voor klein, middel en groot project |
+| **Fase** | Implementatiefase D — GitHub-automatisering |
+| **Bezig met** | D — sjablonen en controles voor GitHub |
 | **Algemene stand** | Op schema |
 
 ## Wacht op Tom
 
-- [ ] Pull request "Fase C: projectsjablonen" bekijken en akkoord geven.
+- [ ] Pull request "Fase D: GitHub-automatisering" bekijken en akkoord geven.
+- [ ] Na merge: slot op `main` van de upos-repo instellen (stappenplan GITHUB_SETUP.md §3a).
 
 ## Implementatiefases
 
@@ -22,8 +23,8 @@
 |---|---|---|
 | A | Analyse en implementatieplan | APPROVED (2026-12-07) |
 | B | UPOS-kern: regels, goedkeuring, werkwijze, kwaliteit, startprompt, koppeling | RELEASED (PR #1, 2026-12-11) |
-| C | Projectsjablonen | READY FOR REVIEW |
-| D | GitHub-automatisering: PR- en issue-sjablonen, controles, slot op `main` | GEPLAND |
+| C | Projectsjablonen | APPROVED (2026-12-11), merge door Tom |
+| D | GitHub-automatisering: PR- en issue-sjablonen, controles, slot op `main` | READY FOR REVIEW |
 | E | Vercel: preview, live zetten, terugdraaien | GEPLAND |
 | F | Testen op een oefenproject | GEPLAND |
 | G | Oplevering: handleiding, checklist, installatie in Claude Code | GEPLAND |
@@ -34,6 +35,7 @@
 |---|---|---|
 | 2026-12-07 | Richting en implementatieplan (fase A): aparte repo `upos`, UPOS als basis van de bestaande Claude Code-opstelling, Engelse bestandsnamen met Nederlandse inhoud | Chat |
 | 2026-12-11 | UPOS-kern (fase B) inhoudelijk akkoord | Chat; daarna door Tom gemerged (PR #1) |
+| 2026-12-11 | Projectsjablonen (fase C) inhoudelijk akkoord, incl. besluit B006 | Chat |
 
 ## Problemen en blokkades
 
@@ -48,4 +50,4 @@
 
 ## Volgende stap
 
-Na akkoord en merge van fase C: fase D (GitHub-sjablonen en automatische controles).
+Na akkoord en merge van fase D: Tom zet het slot op `main`; daarna fase E (Vercel).

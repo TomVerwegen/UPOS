@@ -1,0 +1,45 @@
+name: Fout melden
+description: Iets werkt niet zoals het hoort
+title: "Fout: "
+labels: ["fout"]
+body:
+  - type: textarea
+    id: wat
+    attributes:
+      label: Wat gaat er mis?
+      description: Beschrijf het in je eigen woorden.
+    validations:
+      required: true
+  - type: textarea
+    id: stappen
+    attributes:
+      label: Hoe kan ik het zelf zien gebeuren?
+      description: Wat deed je, stap voor stap?
+      value: |
+        1.
+        2.
+  - type: textarea
+    id: verwacht
+    attributes:
+      label: Wat had er moeten gebeuren?
+  - type: dropdown
+    id: waar
+    attributes:
+      label: Waar zag je het?
+      options:
+        - Live-versie
+        - Preview
+        - Weet ik niet
+  - type: dropdown
+    id: ernst
+    attributes:
+      label: Hoe erg is het?
+      options:
+        - Spoed — gebruikers kunnen iets belangrijks niet
+        - Normaal — vervelend, maar er is een omweg
+        - Klein — cosmetisch
+  - type: textarea
+    id: extra
+    attributes:
+      label: Schermafbeelding of extra info
+      description: Sleep een plaatje hierheen als je er een hebt.

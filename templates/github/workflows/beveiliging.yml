@@ -1,0 +1,43 @@
+# =====================================================================
+# UPOS — extra beveiligingscontroles (middel en groot project)
+#
+# LET OP: deze twee controles zijn gratis voor OPENBARE projecten.
+# Bij een PRIVÉ project op een gratis GitHub-account werken ze niet
+# (GitHub vraagt daar een betaald pakket voor). Gebruik dit bestand dan
+# niet; dependabot.yml (zie templates/github/) werkt wél overal.
+# =====================================================================
+
+name: Beveiliging
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 4 * * 1"   # elke maandagnacht een extra ronde
+
+permissions:
+  contents: read
+
+jobs:
+  afhankelijkheden:
+    name: Nieuwe bouwstenen controleren
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      # Kijkt of een pull request bouwstenen toevoegt met bekende zwakke plekken.
+      - uses: actions/dependency-review-action@v4
+
+  codeql:
+    name: Code-beveiligingsscan
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+      security-events: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: github/codeql-action/init@v3
+        with:
+          languages: javascript-typescript
+      - uses: github/codeql-action/analyze@v3
