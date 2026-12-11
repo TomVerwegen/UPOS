@@ -2,6 +2,14 @@
 
 Indeling per versie: **Toegevoegd**, **Gewijzigd**, **Hersteld**, **Verwijderd**, **Beveiliging**.
 
+## [1.0-vercel] — 2026-12-11
+
+### Toegevoegd
+- `VERCEL_GUIDE.md`: hoe preview en productie werken en gescheiden blijven, wat Claude via de Vercel-koppeling zelf mag, een nieuw project koppelen, live zetten, terugdraaien (incl. beperking Hobby-pakket en databasewijzigingen), optionele extra rem voor grote projecten.
+
+### Gewijzigd
+- `QUALITY_PROTOCOL.md` §6 verwijst nu naar `VERCEL_GUIDE.md`.
+
 ## [1.0-github] — 2026-12-11
 
 ### Toegevoegd

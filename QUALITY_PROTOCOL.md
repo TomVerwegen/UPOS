@@ -73,4 +73,4 @@ Gaat er iets mis na het live zetten:
 3. **Nette route:** Claude maakt daarna een `hotfix/*`-tak met het herstel, via de normale bouwcyclus.
 4. Bij databasewijzigingen: het terugweg-plan van die migratie volgen. Pas na Toms akkoord.
 
-Het precieze Vercel-stappenplan staat in de Vercel-handleiding (volgt in fase E).
+Het precieze Vercel-stappenplan staat in [VERCEL_GUIDE.md](VERCEL_GUIDE.md) §6.

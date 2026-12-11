@@ -35,9 +35,9 @@ Deze repository (`upos`) is het origineel. Projecten krijgen kopieën en sjablon
 | [templates/](templates/README.md) | Kant-en-klare projectdocumenten voor klein, middel en groot | – |
 | [upos/](upos/PROJECT_STATUS.md) | Status en besluiten van UPOS zelf (UPOS volgt zijn eigen regels) | – |
 | [GITHUB_SETUP.md](GITHUB_SETUP.md) | Welke GitHub-bestanden per projectgrootte, wat kan op welk account, stappenplan voor het slot op `main` | – |
+| [VERCEL_GUIDE.md](VERCEL_GUIDE.md) | Preview, live zetten, terugdraaien, scheiding preview/productie | – |
 
 **Nog te maken** (volgende fases):
-- `VERCEL_GUIDE.md` — preview, live zetten en terugdraaien (fase E)
 - `USER_GUIDE.md` en `CHECKLIST.md` — handleiding en controlelijst (fase G)
 
 ## 4. Het principe in één plaatje
