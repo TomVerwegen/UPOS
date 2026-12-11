@@ -4,7 +4,7 @@
 
 ## 1. De vier statussen
 
-Elke taak en elke wijziging heeft altijd precies één van deze statussen:
+Zodra er aan een taak of wijziging gewerkt wordt, heeft die altijd precies één van deze statussen:
 
 | Status | Betekent | Wie zet hem? |
 |---|---|---|
@@ -12,6 +12,8 @@ Elke taak en elke wijziging heeft altijd precies één van deze statussen:
 | `READY FOR REVIEW` | Klaar, getest, preview staat klaar. Tom mag kijken. | Claude |
 | `APPROVED` | Tom heeft het **uitdrukkelijk** goedgekeurd. | Alleen Tom |
 | `RELEASED` | Het staat echt live voor gebruikers. | Claude, nadat het live staat en is gecontroleerd |
+
+Een taak die nog niet begonnen is, staat op `GEPLAND`. Dat is alleen een startpositie, geen goedkeuringsstatus.
 
 Vergelijk het met een verbouwing: *bezig* → *klaar voor oplevering* → *opdrachtgever tekent af* → *bewoners trekken erin*.
 

@@ -2,6 +2,15 @@
 
 Indeling per versie: **Toegevoegd**, **Gewijzigd**, **Hersteld**, **Verwijderd**, **Beveiliging**.
 
+## [1.0-sjablonen] — 2026-12-11
+
+### Toegevoegd
+- `templates/`: 13 projectsjablonen plus een project-README en een uitleg welke sjablonen bij welke projectgrootte horen. Elk sjabloon bestaat één keer; stukken voor een bepaalde grootte zijn gemarkeerd.
+- `upos/PROJECT_STATUS.md` en `upos/DECISIONS.md`: UPOS houdt nu zelf ook zijn status en besluiten bij.
+
+### Gewijzigd
+- `APPROVAL_PROTOCOL.md` §1: startpositie `GEPLAND` voor taken die nog niet begonnen zijn (besluit B006). De vier goedkeuringsstatussen zijn ongewijzigd.
+
 ## [1.0-kern] — 2026-12-07
 
 ### Toegevoegd
