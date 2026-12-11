@@ -27,6 +27,8 @@ Elk sjabloon staat hier maar één keer. Een klein project gebruikt dezelfde sja
 
 **Totaal:** klein 3 documenten + regels, middel 7 + regels, groot alle 13 (incl. regels). Steeds plus de `README.md`.
 
+De GitHub-sjablonen (pull request, issues, automatische controles) staan in [`github/`](github/PULL_REQUEST_TEMPLATE.md). Welke je per grootte gebruikt, staat in [GITHUB_SETUP.md](../GITHUB_SETUP.md).
+
 ## Hoe vult Claude ze in?
 
 1. Kopieer de bestanden voor de gekozen grootte naar de map `/upos` van het project.

@@ -34,9 +34,9 @@ Deze repository (`upos`) is het origineel. Projecten krijgen kopieën en sjablon
 | [CHANGELOG.md](CHANGELOG.md) | Wat is er aan UPOS veranderd | – |
 | [templates/](templates/README.md) | Kant-en-klare projectdocumenten voor klein, middel en groot | – |
 | [upos/](upos/PROJECT_STATUS.md) | Status en besluiten van UPOS zelf (UPOS volgt zijn eigen regels) | – |
+| [GITHUB_SETUP.md](GITHUB_SETUP.md) | Welke GitHub-bestanden per projectgrootte, wat kan op welk account, stappenplan voor het slot op `main` | – |
 
 **Nog te maken** (volgende fases):
-- `github/` — sjablonen voor pull requests, issues en automatische controles (fase D)
 - `VERCEL_GUIDE.md` — preview, live zetten en terugdraaien (fase E)
 - `USER_GUIDE.md` en `CHECKLIST.md` — handleiding en controlelijst (fase G)
 

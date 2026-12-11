@@ -15,6 +15,7 @@ UPOS is de vaste werkwijze van Tom voor al zijn projecten met Claude, GitHub en 
 | Weten hoe een wijziging van idee tot live gaat | [DEVELOPMENT_WORKFLOW.md](DEVELOPMENT_WORKFLOW.md) |
 | Weten hoe kwaliteit en veiligheid bewaakt worden | [QUALITY_PROTOCOL.md](QUALITY_PROTOCOL.md) |
 | UPOS koppelen aan mijn Claude Code op Windows | [CLAUDE_INTEGRATION.md](CLAUDE_INTEGRATION.md) |
+| GitHub inrichten voor een project | [GITHUB_SETUP.md](GITHUB_SETUP.md) |
 | De lege projectdocumenten zien | [templates/](templates/README.md) |
 | Weten hoe ver UPOS zelf is | [upos/PROJECT_STATUS.md](upos/PROJECT_STATUS.md) |
 

@@ -1,0 +1,20 @@
+# UPOS — Dependabot houdt bouwstenen van anderen up-to-date.
+# Werkt op elk GitHub-account, ook privé en gratis.
+# Dependabot opent zelf een pull request als er een update is.
+# Die PR's volgen dezelfde regels: Tom bekijkt en merget.
+
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: "/"
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 5
+    groups:
+      kleine-updates:
+        update-types: ["minor", "patch"]
+
+  - package-ecosystem: github-actions
+    directory: "/"
+    schedule:
+      interval: monthly

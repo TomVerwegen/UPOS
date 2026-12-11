@@ -1,0 +1,67 @@
+# =====================================================================
+# UPOS — automatische controles bij elk pull request
+#
+# Deze "robot" draait bij elk voorstel tot wijziging (pull request) en
+# bij elke update van main. Uitslag: groen vinkje of rood kruisje.
+#
+# Hij is gemaakt voor projecten met een package.json (JavaScript /
+# TypeScript, bijv. Next.js of Vite). Elke stap draait alleen als het
+# project dat script heeft; zo werkt dezelfde file voor klein en groot.
+# Ander soort project? Dan past Claude de stap "Controles" aan.
+# =====================================================================
+
+name: Controles
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+# Twee keer snel achter elkaar geüpload? Dan telt alleen de nieuwste.
+concurrency:
+  group: controles-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  bouwen-en-testen:
+    name: Bouwen en testen
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      # Vereist een package-lock.json in het project (die maakt npm vanzelf).
+      - name: Bouwstenen installeren
+        run: npm ci
+
+      # Elke regel draait alleen als het script in package.json bestaat.
+      - name: Linting (stijlcontrole)
+        run: npm run lint --if-present
+      - name: Typecheck
+        run: npm run typecheck --if-present
+      - name: Tests
+        run: npm run test --if-present
+      - name: Bouwen
+        run: npm run build --if-present
+
+  geheimen:
+    name: Geheimen-scan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      # Zoekt naar wachtwoorden en sleutels die per ongeluk in de code staan.
+      - uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

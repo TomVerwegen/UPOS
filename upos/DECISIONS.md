@@ -63,4 +63,4 @@
 | **Aanleiding** | Takenlijsten hebben ook taken die nog niet gestart zijn. De vier statussen dekken dat niet. |
 | **Besluit** | `GEPLAND` toegevoegd als startpositie. Het is géén goedkeuringsstatus. |
 | **Gevolgen** | Aanvulling in APPROVAL_PROTOCOL §1. |
-| **Status** | Voorgesteld — onderdeel van PR fase C |
+| **Status** | Goedgekeurd door Tom op 2026-12-11 (met fase C) |
